@@ -1,3 +1,5 @@
+# Goals
+
 * mvc
 * blueprints
 * engines
@@ -6,4 +8,14 @@
 * cli
 * js / cs
 * mincer
-* etc
+* default configurations (CoC)
+* predefined structure
+
+# target folder structure
+
+```
+.
++-- app
++-- test
++-- app.js
+```
