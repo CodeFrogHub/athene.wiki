@@ -14,8 +14,10 @@
 # target folder structure
 
 ```
-.
-+-- app
-+-- test
-+-- app.js
+ProjectFolder
+├── app
+│
+├── test
+│
+└── app.js
 ```
