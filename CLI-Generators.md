@@ -29,3 +29,18 @@
 
 ## Custom Generator
 ``` TODO: coming soon ```
+
+### Custom Generator Folder Structure
+
+```
+GeneratorFolder
+├── templates
+| ├── coffeescript
+| | └── [anything/relative/from/ProjectFolder].{any}
+| |
+| └── javascript
+|   └── [anything/relative/from/ProjectFolder].{any}
+|
+├── package.json
+└── index.js
+```
