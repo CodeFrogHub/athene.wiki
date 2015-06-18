@@ -1,1 +1,4 @@
-Welcome to the athene wiki!
+## Todo for Documentation
+
+- [ ] Getting Started
+- [ ] Assets
