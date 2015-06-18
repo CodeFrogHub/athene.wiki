@@ -2,3 +2,40 @@
 
 - [ ] Getting Started
 - [ ] Assets
+- [ ] Security
+  - [ ] Clickjacking
+  - [ ] CORS
+  - [ ] CSP
+  - [ ] CSRF
+  - [ ] DDOS
+  - [ ] P3P
+  - [ ] Socket Hijacking
+  - [ ] STS
+  - [ ] XSS
+- [ ] Bower
+- [ ] NPM
+- [ ] CLI
+- [ ] CLI Generators
+- [ ] Config
+- [ ] Controllers
+- [ ] Athene.json
+- [ ] Database
+- [ ] Deployment
+- [ ] Engines
+- [ ] Fixtures
+- [ ] Filters
+- [ ] Services
+- [ ] Hooks
+- [ ] Internationalizations
+- [ ] Logging
+- [ ] Models
+- [ ] Migrations
+- [ ] ORM
+- [ ] ORM-Adapters
+- [ ] Requirements
+- [ ] Routes
+- [ ] Views
+- [ ] Integration Testing
+- [ ] Unit Testing
+- [ ] E2E Testing
+- [ ] Asset Unit Testing

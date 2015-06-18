@@ -62,7 +62,7 @@ ProjectFolder
 | └── [anything].js
 │
 ├── test
-| ├── assets-unit
+| ├── asset-unit
 | ├── e2e
 | ├── integration
 | ├── unit
